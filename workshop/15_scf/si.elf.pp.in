@@ -1,0 +1,11 @@
+&INPUTPP
+  prefix   = 'si'
+  outdir   = './tmp'
+  filplot  = 'si.elf.dat'
+  plot_num = 8
+/
+&PLOT
+  iflag         = 3
+  output_format = 6
+  fileout       = 'si.elf.cube'
+/

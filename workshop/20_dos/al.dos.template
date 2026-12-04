@@ -1,0 +1,6 @@
+&DOS
+  prefix = 'al'
+  outdir = './tmp'
+  fildos = '__FILDOS__'
+  DeltaE = 0.01
+/

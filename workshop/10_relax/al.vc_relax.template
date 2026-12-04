@@ -1,0 +1,41 @@
+&CONTROL
+  calculation = 'vc-relax'
+  prefix      = 'al'
+  outdir      = './tmp'
+  pseudo_dir  = '__PSEUDO_DIR__'
+  etot_conv_thr = 1.0d-6
+  forc_conv_thr = 1.0d-4
+/
+&SYSTEM
+  ibrav       = 0
+  celldm(1)   = 7.94       ! 4.20 A, deliberately too large
+  nat         = 1
+  ntyp        = 1
+  ecutwfc     = __ECUTWFC__
+  ecutrho     = __ECUTRHO__
+  occupations = 'smearing'
+  smearing    = 'mv'
+  degauss     = 0.02
+/
+&ELECTRONS
+  conv_thr    = 1.0d-10
+  mixing_beta = 0.7
+/
+&IONS
+  ion_dynamics = 'bfgs'
+/
+&CELL
+  cell_dynamics  = 'bfgs'
+  cell_dofree    = 'all'
+  press_conv_thr = 0.5
+/
+ATOMIC_SPECIES
+  Al  26.982  Al.pbe-n-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS alat
+  -0.50  0.00  0.50
+   0.00  0.50  0.50
+  -0.50  0.50  0.00
+ATOMIC_POSITIONS crystal
+  Al  0.00 0.00 0.00
+K_POINTS automatic
+  __K__ __K__ __K__ 0 0 0

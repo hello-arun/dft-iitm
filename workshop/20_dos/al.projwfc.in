@@ -1,0 +1,6 @@
+&PROJWFC
+  prefix  = 'al'
+  outdir  = './tmp'
+  filpdos = 'al'
+  DeltaE  = 0.01
+/

@@ -1,0 +1,11 @@
+&INPUTPP
+  prefix   = 'al_atomic'
+  outdir   = './tmp'
+  filplot  = 'al_atomic.rho.dat'
+  plot_num = 0
+/
+&PLOT
+  iflag         = 3
+  output_format = 6
+  fileout       = 'al_atomic.rho.cube'
+/

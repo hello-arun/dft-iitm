@@ -1,0 +1,33 @@
+&CONTROL
+  calculation = 'scf'
+  prefix      = 'si_atomic'
+  outdir      = './tmp'
+  pseudo_dir  = '__PSEUDO_DIR__'
+/
+&SYSTEM
+  ibrav       = 0
+  celldm(1)   = __CELLDM__
+  nat         = 2
+  ntyp        = 1
+  ecutwfc     = __ECUTWFC__
+  ecutrho     = __ECUTRHO__
+  occupations = 'fixed'
+/
+&ELECTRONS
+  conv_thr    = 1.0d-10
+  mixing_beta = 0.7
+  startingpot       = 'atomic'
+  electron_maxstep  = 0
+  scf_must_converge = .false.
+/
+ATOMIC_SPECIES
+  Si  28.086  Si.pbe-n-rrkjus_psl.1.0.0.UPF
+CELL_PARAMETERS alat
+  -0.50  0.00  0.50
+   0.00  0.50  0.50
+  -0.50  0.50  0.00
+ATOMIC_POSITIONS crystal
+  Si  0.00 0.00 0.00
+  Si  0.25 0.25 0.25
+K_POINTS automatic
+  __K__ __K__ __K__ 0 0 0

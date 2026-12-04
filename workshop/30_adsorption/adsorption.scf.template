@@ -1,0 +1,29 @@
+&CONTROL
+  calculation = 'scf'
+  prefix      = '__PREFIX__'
+  outdir      = './tmp'
+  pseudo_dir  = '__PSEUDO_DIR__'
+/
+&SYSTEM
+  ibrav       = 0
+  nat         = __NAT__
+  ntyp        = __NTYP__
+  ecutwfc     = __ECUTWFC__
+  ecutrho     = __ECUTRHO__
+  occupations = 'smearing'
+  smearing    = 'mv'
+  degauss     = 0.01
+  vdw_corr    = '__VDW__'
+/
+&ELECTRONS
+  conv_thr    = 1.0d-8
+  mixing_beta = 0.3
+/
+ATOMIC_SPECIES
+__ATOMIC_SPECIES__
+CELL_PARAMETERS angstrom
+__CELL__
+ATOMIC_POSITIONS angstrom
+__ATOMIC_POSITIONS__
+K_POINTS automatic
+  __K__ __K__ 1 0 0 0

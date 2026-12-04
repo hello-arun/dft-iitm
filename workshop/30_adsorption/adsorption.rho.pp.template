@@ -1,0 +1,11 @@
+&INPUTPP
+  prefix   = '__PREFIX__'
+  outdir   = './tmp'
+  filplot  = '__PREFIX__.rho.dat'
+  plot_num = 0
+/
+&PLOT
+  iflag         = 3
+  output_format = 6
+  fileout       = '__PREFIX__.rho.cube'
+/

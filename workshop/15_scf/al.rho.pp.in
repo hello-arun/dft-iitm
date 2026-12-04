@@ -1,0 +1,11 @@
+&INPUTPP
+  prefix   = 'al'
+  outdir   = './tmp'
+  filplot  = 'al.rho.dat'
+  plot_num = 0
+/
+&PLOT
+  iflag         = 3
+  output_format = 6
+  fileout       = 'al.rho.cube'
+/

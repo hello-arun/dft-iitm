@@ -1,0 +1,6 @@
+&DOS
+  prefix = 'si'
+  outdir = './tmp'
+  fildos = '__FILDOS__'
+  DeltaE = 0.01
+/
